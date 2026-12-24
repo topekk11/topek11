@@ -10,8 +10,8 @@ body {
 
 /* 2. HEADER & NAVIGATION BAR */
 header{
-    background-color: rgb(40, 6, 112);
-    color: #000;
+    background-color: rgb(54, 10, 148);
+    color: #060101;
     text-align: center;
     padding: 25px 15px;
 }
@@ -22,7 +22,7 @@ header h1
 }
 
 nav a{
-    color:aqua;
+    color:rgb(183, 244, 244);
     text-decoration: none;
     margin: 0 12px;
     padding: 6px 14px;
@@ -31,7 +31,7 @@ nav a{
 }
 
 nav a:hover {
- background-color: #3b82f6;
+ background-color: #0cd854;
 }
 
 /* 3. CONTENT SECTIONS (CARD LAYOUT) */
@@ -81,7 +81,7 @@ tr:hover {
 
 /* 6. FOOTER */
 footer {
- background-color: #a22424;
+ background-color: #b61515;
  color: #ffffff;
  text-align: center;
  padding: 15px;
@@ -239,3 +239,39 @@ textarea:focus {
  color: #b91c1c;
  border: 1px solid #ef4444;
 }
+
+/* 10. GALLERY GRID STYLING */
+ .gallery-grid { 
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+ gap: 18px; 
+ margin-top: 20px; 
+} 
+
+ .gallery-item {
+ margin: 0; background-color: #f8fafc; 
+ border: 1px solid #c60b0b; 
+ border-radius: 8px; 
+ overflow: hidden;
+ transition: transform 0.2s ease, box-shadow 0.2s ease; 
+} 
+
+ .gallery-item:hover { 
+ transform: translateY(-4px); 
+ box-shadow: 0 6px 14px rgba(10, 1, 1, 0.12);
+} 
+
+ .gallery-item img { 
+ width: 100%; 
+ height: 190px;
+ object-fit: cover; 
+ display: block;
+} 
+
+ .gallery-item figcaption { 
+ padding: 10px 12px;
+ font-size: 14px;
+ font-weight: bold; 
+ text-align: center; 
+ color: #bb600c; 
+} 
